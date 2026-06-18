@@ -115,9 +115,21 @@ public class ResourceZone : MonoBehaviour
         collectionTimer = 0;
     }
 
-    public ValResources GetResourceType()
+    public string GetResourceType()
     {
-        return resourceType;
+        switch (resourceType)
+        {
+            case ValResources.Res1:
+                return "Железо";
+            case ValResources.Res2:
+                return "Красное золото";
+            case ValResources.Res3:
+                return "Платина";
+            case ValResources.Res4:
+                return "Магслиток";
+            default:
+                return resourceType.ToString();
+        }
     }
 
     public float GetAmount()

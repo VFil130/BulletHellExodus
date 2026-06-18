@@ -33,6 +33,8 @@ public class EnemyManager : MonoBehaviour
         public int spawnLevel;
         public int spawnCount;
         public SpawnStrategy spawnStrategy;
+        public int spawnEveryNWaves = 1;
+        [HideInInspector] public int lastSpawnWave;
         [HideInInspector] public float baseSpawnDelay;
     }
     public enum DamageType
@@ -232,7 +234,9 @@ public class EnemyManager : MonoBehaviour
 
             if (spawnData.spawnLevel <= waveController.waveLevel)
             {
-                if (Time.time >= spawnData.nextSpawn)
+                int waveDiff = waveController.waveLevel - spawnData.spawnLevel;
+                bool waveMatches = waveDiff % spawnData.spawnEveryNWaves == 0;
+                if (waveMatches && Time.time >= spawnData.nextSpawn)
                 {
                     if (spawnData.enemyPrefab != null && spawnData.spawnStrategy != null)
                     {
@@ -264,6 +268,7 @@ public class EnemyManager : MonoBehaviour
                     }
 
                     spawnData.nextSpawn = Time.time + spawnData.spawnDelay;
+                    spawnData.lastSpawnWave = waveController.waveLevel;
                 }
             }
         }

@@ -17,7 +17,7 @@ MonoBehaviour:
   damage: 5
   abilityPrefab: {fileID: 2954845818976924223, guid: b91617a876df4db4ca8a175e7f22a51f, type: 3}
   pierce: 0
-  level: 0
+  level: 1
   nextLevelData: {fileID: 11400000, guid: bbbfecdc208417e41845cae6080e034d, type: 2}
   description: "\u0421\u043D\u0438\u0436\u0430\u0435\u0442 \u0441\u043E\u043F\u0440\u043E\u0442\u0438\u0432\u043B\u0435\u043D\u0438\u0435
     \u043C\u0430\u0433\u0438\u0438 \u043F\u043E\u0440\u0430\u0436\u0451\u043D\u043D\u044B\u0445
@@ -26,3 +26,4 @@ MonoBehaviour:
   radius: 0
   tickRate: 0
   shoots: 0
+  power: 0

@@ -142,7 +142,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   resourceType: 3
-  amount: 5
+  amount: 10
   collectionTime: 10
   filler: {fileID: 1736123639262036613}
   detectionRadius: 3

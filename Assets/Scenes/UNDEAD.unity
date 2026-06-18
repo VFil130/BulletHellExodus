@@ -2181,9 +2181,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Effects
-
-'
+  m_text: "\u042D\u0444\u0444\u0435\u043A\u0442\u044B"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ef4173c7c333655498b738297619fe83, type: 2}
   m_sharedMaterial: {fileID: -3619318309311097558, guid: ef4173c7c333655498b738297619fe83, type: 2}
@@ -6079,7 +6077,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Music
+  m_text: "\u041C\u0443\u0437\u044B\u043A\u0430"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ef4173c7c333655498b738297619fe83, type: 2}
   m_sharedMaterial: {fileID: -3619318309311097558, guid: ef4173c7c333655498b738297619fe83, type: 2}
@@ -7438,6 +7436,8 @@ MonoBehaviour:
     spawnLevel: 1
     spawnCount: 5
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 6547806248122832778, guid: 6fe64ca94c2dbe945a8abeb1c8bd2eca, type: 3}
     spawnDelay: 60
@@ -7445,6 +7445,8 @@ MonoBehaviour:
     spawnLevel: 2
     spawnCount: 15
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 3
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 6547806248122832778, guid: 6fe64ca94c2dbe945a8abeb1c8bd2eca, type: 3}
     spawnDelay: 6
@@ -7452,6 +7454,8 @@ MonoBehaviour:
     spawnLevel: 5
     spawnCount: 6
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 6547806248122832778, guid: 6fe64ca94c2dbe945a8abeb1c8bd2eca, type: 3}
     spawnDelay: 9
@@ -7459,6 +7463,8 @@ MonoBehaviour:
     spawnLevel: 10
     spawnCount: 12
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 1409837867761994932, guid: 6ab84eadf99caf84eb475d2fee08af1c, type: 3}
     spawnDelay: 15
@@ -7466,6 +7472,8 @@ MonoBehaviour:
     spawnLevel: 3
     spawnCount: 3
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 3132267319117280303, guid: dc5e48730fa69e44faa56a6533f584d1, type: 3}
     spawnDelay: 30
@@ -7473,6 +7481,8 @@ MonoBehaviour:
     spawnLevel: 1
     spawnCount: 10
     spawnStrategy: {fileID: 11400000, guid: 81b8bd5af09b33347a58d7435c5e66c8, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 4958107260073855455, guid: e3a4c70528fb0624a97a8e4222bce7c7, type: 3}
     spawnDelay: 30
@@ -7480,6 +7490,8 @@ MonoBehaviour:
     spawnLevel: 8
     spawnCount: 1
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 2821277506529130870, guid: f033a77f4490d4c4999207228bfd203f, type: 3}
     spawnDelay: 120
@@ -7487,6 +7499,8 @@ MonoBehaviour:
     spawnLevel: 10
     spawnCount: 1
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 10
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   spawnRadius: 10
   damageNumberPrefab: {fileID: 3375825228618179330, guid: 50a8ba0807296324cb365a74cca21a09, type: 3}
@@ -8054,7 +8068,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '0
+  m_text: '1
 
 '
   m_isRightToLeft: 0

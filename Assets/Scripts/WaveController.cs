@@ -54,7 +54,7 @@ public class WaveController : MonoBehaviour
         if (waveLevel == 2)
         {
             EvacZone.instance.Activate();
-            ShowNotify("EVACUATION ACTIVE!");
+            ShowNotify("ДОСТУПНА ЭВАКУАЦИЯ!");
         }
 
         SpawnResourceZone();
@@ -79,7 +79,7 @@ public class WaveController : MonoBehaviour
         {
             activeResourceZones.Add(newZone);
             zoneQueue.Enqueue(newZone);
-            ShowNotify($"Resource zone appeared! (+{newZone.GetAmount()} {newZone.GetResourceType()})");
+            ShowNotify($"Появился ресурс (+{newZone.GetAmount()} {newZone.GetResourceType()})");
 
             if (activeResourceZones.Count > maxActiveZones)
             {
@@ -108,7 +108,7 @@ public class WaveController : MonoBehaviour
             if (oldestZone != null && activeResourceZones.Contains(oldestZone))
             {
                 activeResourceZones.Remove(oldestZone);
-                ShowNotify("Resource zone disappeared!");
+                ShowNotify("Зона ресурсов исчезла!");
                 Destroy(oldestZone.gameObject);
             }
         }
@@ -125,7 +125,7 @@ public class WaveController : MonoBehaviour
                 zoneQueue = new Queue<ResourceZone>(zoneQueue.Where(z => z != zone));
             }
 
-            ShowNotify($"Collected {zone.GetAmount()} {zone.GetResourceType()}!");
+            ShowNotify($"Собраны {zone.GetAmount()} {zone.GetResourceType()}!");
             Destroy(zone.gameObject);
         }
     }

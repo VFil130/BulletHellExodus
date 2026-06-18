@@ -567,8 +567,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 24
+  m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -4401,15 +4401,19 @@ MonoBehaviour:
     spawnDelay: 3
     nextSpawn: 1
     spawnLevel: 1
-    spawnCount: 5
+    spawnCount: 3
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 3205153210512187286, guid: af016addb4716384e81e183c0cf934a5, type: 3}
-    spawnDelay: 60
+    spawnDelay: 50
     nextSpawn: 3
-    spawnLevel: 2
-    spawnCount: 15
+    spawnLevel: 3
+    spawnCount: 10
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 3
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 3205153210512187286, guid: af016addb4716384e81e183c0cf934a5, type: 3}
     spawnDelay: 6
@@ -4417,13 +4421,17 @@ MonoBehaviour:
     spawnLevel: 5
     spawnCount: 6
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 3205153210512187286, guid: af016addb4716384e81e183c0cf934a5, type: 3}
-    spawnDelay: 9
+    spawnDelay: 40
     nextSpawn: 1
     spawnLevel: 10
     spawnCount: 12
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 4410341269735653026, guid: d3be73bc3682650428f7772cc409c625, type: 3}
     spawnDelay: 15
@@ -4431,6 +4439,8 @@ MonoBehaviour:
     spawnLevel: 3
     spawnCount: 1
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 3132267319117280303, guid: 27b5044b9ed328549851847b9950e717, type: 3}
     spawnDelay: 30
@@ -4438,6 +4448,8 @@ MonoBehaviour:
     spawnLevel: 1
     spawnCount: 10
     spawnStrategy: {fileID: 11400000, guid: 81b8bd5af09b33347a58d7435c5e66c8, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 3132267319117280303, guid: 94445afb97bc4f7499d6d24466fb950f, type: 3}
     spawnDelay: 24
@@ -4445,6 +4457,8 @@ MonoBehaviour:
     spawnLevel: 5
     spawnCount: 2
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 4262161995234957982, guid: 9efcdb7f96453fd48b17be01055c1789, type: 3}
     spawnDelay: 18
@@ -4452,6 +4466,8 @@ MonoBehaviour:
     spawnLevel: 7
     spawnCount: 1
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 3205153210512187286, guid: d9a66415caa699145b595651790a6bf1, type: 3}
     spawnDelay: 30
@@ -4459,6 +4475,8 @@ MonoBehaviour:
     spawnLevel: 5
     spawnCount: 10
     spawnStrategy: {fileID: 11400000, guid: 3a88de797cd08bf4a9eaca46c25e428e, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: -4124265209754055890, guid: d5928d6d49aa93f499395b9046f6eac1, type: 3}
     spawnDelay: 15
@@ -4466,6 +4484,8 @@ MonoBehaviour:
     spawnLevel: 4
     spawnCount: 2
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 1
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 1038671560435702052, guid: 37c9d8f2db0dcb24db73509aaeae0668, type: 3}
     spawnDelay: 60
@@ -4473,6 +4493,8 @@ MonoBehaviour:
     spawnLevel: 12
     spawnCount: 1
     spawnStrategy: {fileID: 11400000, guid: 3a88de797cd08bf4a9eaca46c25e428e, type: 2}
+    spawnEveryNWaves: 2
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   - enemyPrefab: {fileID: 6507311661795251682, guid: 9071b224c9cfbbd49a8e9408d80af1fc, type: 3}
     spawnDelay: 60
@@ -4480,6 +4502,8 @@ MonoBehaviour:
     spawnLevel: 10
     spawnCount: 1
     spawnStrategy: {fileID: 11400000, guid: 323418c26e1cc5542a11579f22791e15, type: 2}
+    spawnEveryNWaves: 10
+    lastSpawnWave: 0
     baseSpawnDelay: 0
   spawnRadius: 10
   damageNumberPrefab: {fileID: 3375825228618179330, guid: 50a8ba0807296324cb365a74cca21a09, type: 3}
@@ -4768,7 +4792,7 @@ Transform:
   m_GameObject: {fileID: 362706760}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -59.4, y: 0.1, z: 0}
+  m_LocalPosition: {x: -58.04, y: 0.1, z: 0}
   m_LocalScale: {x: 8.7625, y: 78.512, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5806,8 +5830,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 24
+  m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -7878,7 +7902,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Music
+  m_text: "\u041C\u0443\u0437\u044B\u043A\u0430"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ef4173c7c333655498b738297619fe83, type: 2}
   m_sharedMaterial: {fileID: -3619318309311097558, guid: ef4173c7c333655498b738297619fe83, type: 2}
@@ -8359,7 +8383,7 @@ Transform:
   m_GameObject: {fileID: 546152308}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.70711, w: -0.70710367}
-  m_LocalPosition: {x: -9.3, y: -35.6, z: 0}
+  m_LocalPosition: {x: -9.3, y: -32.71, z: 0}
   m_LocalScale: {x: 8.7625, y: 121.693596, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10909,7 +10933,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &742796792
 RectTransform:
   m_ObjectHideFlags: 0
@@ -13287,9 +13311,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Effects
-
-'
+  m_text: "\u042D\u0444\u0444\u0435\u043A\u0442\u044B"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ef4173c7c333655498b738297619fe83, type: 2}
   m_sharedMaterial: {fileID: -3619318309311097558, guid: ef4173c7c333655498b738297619fe83, type: 2}
@@ -17217,8 +17239,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 24
+  m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -24963,9 +24985,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '0
-
-'
+  m_text: 1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ef4173c7c333655498b738297619fe83, type: 2}
   m_sharedMaterial: {fileID: -3619318309311097558, guid: ef4173c7c333655498b738297619fe83, type: 2}
@@ -113611,8 +113631,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 24
+  m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

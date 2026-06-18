@@ -11,7 +11,6 @@ public class ProjectileCast : AbilityStats
     protected Quaternion projectileRotation;
     protected virtual void CreateProjectile(Vector3 position, Quaternion rotation)
     {
-        //GameObject projectile = Instantiate(projectilePrefab, position, rotation);
         var projectile = ObjectPooler.instance.GetObject(ID, position, rotation);
         Projectile projectileScript = projectile.GetComponent<Projectile>();
         projectileScript.Initialize(this);

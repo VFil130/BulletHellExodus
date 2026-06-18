@@ -172,7 +172,7 @@ public class Enemy : MonoBehaviour
         {
             StopCoroutine(activeEffects[id]);
             activeEffects.Remove(id);
-            currentMoveSpeed /=power ; // при повышении способности может возникнуть проблема с возвратом неверного значения
+            currentMoveSpeed /=power ; 
             activeEffects.Add(id, StartCoroutine(SlowEffect(power, time)));
         }
         else
@@ -192,7 +192,7 @@ public class Enemy : MonoBehaviour
         {
             StopCoroutine(activeEffects[id]);
             activeEffects.Remove(id);
-            currentDamage /= power; // при повышении способности может возникнуть проблема с возвратом неверного значения
+            currentDamage /= power; 
             activeEffects.Add(id, StartCoroutine(WeaknesEffect(power, time)));
         }
         else

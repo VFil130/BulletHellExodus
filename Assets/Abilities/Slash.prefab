@@ -48,7 +48,7 @@ MonoBehaviour:
   abilityData: {fileID: 11400000, guid: 83f9625e540c9c04697df4a1389858f7, type: 2}
   abilityCaster: {fileID: 0}
   level: 0
-  icon: {fileID: 21300000, guid: e186a454b220f81458e4cb8c0f2fd743, type: 3}
+  icon: {fileID: 4176362632249098406, guid: a9073dc9185a1594480223a8b5eed9f1, type: 3}
   name: "\u0412\u0438\u0445\u0440\u044C"
   id: 5
   isBought: 0
