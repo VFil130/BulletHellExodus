@@ -100,4 +100,9 @@ public class Melee : MonoBehaviour
     {
         transform.RotateAround(parentAbility.transform.position, Vector3.forward, speed * Time.deltaTime);
     }
+    public void MoveAwayFromPlayer(float multyplyer)
+    {
+        Vector3 dir = (transform.position - parentAbility.transform.position).normalized;
+        transform.Translate(dir * speed * Time.deltaTime * multyplyer, Space.World);
+    }
 }
