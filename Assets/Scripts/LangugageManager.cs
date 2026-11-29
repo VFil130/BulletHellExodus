@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Xml;
 using UnityEngine;
 
 public class LanguageManager : MonoBehaviour
@@ -13,7 +14,7 @@ public class LanguageManager : MonoBehaviour
         public string english;
     }
 
-    public List<Translation> translations = new List<Translation>();
+    private Dictionary<string, Translation> translations = new Dictionary<string, Translation>();
 
     void Awake()
     {
@@ -21,6 +22,7 @@ public class LanguageManager : MonoBehaviour
         {
             Instance = this;
             DontDestroyOnLoad(gameObject);
+            LoadTranslations();
             LoadLanguage();
         }
         else
@@ -31,7 +33,6 @@ public class LanguageManager : MonoBehaviour
 
     public void SetLanguage(int languageIndex)
     {
-        // 0 - Russian, 1 - English
         PlayerPrefs.SetInt("Language", languageIndex);
         ApplyLanguage();
     }
@@ -40,9 +41,31 @@ public class LanguageManager : MonoBehaviour
     {
         if (!PlayerPrefs.HasKey("Language"))
         {
-            PlayerPrefs.SetInt("Language", 0); // По умолчанию русский
+            PlayerPrefs.SetInt("Language", 0);
         }
         ApplyLanguage();
+    }
+
+    void LoadTranslations()
+    {
+        TextAsset xmlFile = Resources.Load<TextAsset>("Translations");
+        if (xmlFile == null)
+        {
+            Debug.LogError("Translations.xml not found in Resources!");
+            return;
+        }
+
+        XmlDocument xmlDoc = new XmlDocument();
+        xmlDoc.LoadXml(xmlFile.text);
+
+        foreach (XmlNode node in xmlDoc.SelectNodes("//translation"))
+        {
+            Translation translation = new Translation();
+            translation.key = node.Attributes["key"].Value;
+            translation.russian = node.Attributes["russian"].Value;
+            translation.english = node.Attributes["english"].Value;
+            translations[translation.key] = translation;
+        }
     }
 
     void ApplyLanguage()
@@ -56,11 +79,17 @@ public class LanguageManager : MonoBehaviour
 
     public string GetTranslation(string key, int languageIndex)
     {
-        Translation translation = translations.Find(t => t.key == key);
-        if (translation != null)
+        Translation translation;
+        if (!translations.TryGetValue(key, out translation))
         {
-            return languageIndex == 0 ? translation.russian : translation.english;
+            return $"[{key}]";
         }
-        return $"[{key}]";
+
+        return languageIndex == 0 ? translation.russian : translation.english;
+    }
+
+    public string GetTranslation(string key)
+    {
+        return GetTranslation(key, PlayerPrefs.GetInt("Language"));
     }
 }

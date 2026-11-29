@@ -110,11 +110,11 @@ public class AbilityManager : MonoBehaviour
 
             if (AbilitiesToChoose[i].Level > 0)
             {
-                abilityCards[i].description.text = AbilitiesToChoose[i].abilityData.NextLevelData.Description;
+                abilityCards[i].description.text = Description(AbilitiesToChoose[i].abilityData, AbilitiesToChoose[i].abilityData.NextLevelData);
             }
             else
             {
-                abilityCards[i].description.text = AbilitiesToChoose[i].abilityData.Description;
+                abilityCards[i].description.text = Description(null, AbilitiesToChoose[i].abilityData);
             }
         }
 
@@ -122,5 +122,29 @@ public class AbilityManager : MonoBehaviour
         {
             abilityCards[i].abilityPanel.SetActive(false);
         }
+    }
+
+    private string Description(AbilityData from, AbilityData to)
+    {
+        string text = "";
+        text += Stat("damage", from == null ? 0 : from.Damage, to.Damage);
+        text += Stat("radius", from == null ? 0 : from.Radius, to.Radius);
+        text += Stat("speed", from == null ? 0 : from.Speed, to.Speed);
+        text += Stat("duration", from == null ? 0 : from.Duration, to.Duration);
+        text += Stat("pierce", from == null ? 0 : from.Pierce, to.Pierce);
+        text += Stat("shoots", from == null ? 0 : from.Shoots, to.Shoots);
+        text += Stat("power", from == null ? 0 : from.Power, to.Power);
+        text += Stat("tickRate", from == null ? 0 : from.TickRate, to.TickRate);
+        text += Stat("castInterval", from == null ? 0 : from.CastInterval, to.CastInterval);
+        return text.TrimEnd('\n');
+    }
+
+    private string Stat(string key, float from, float to)
+    {
+        float delta = to - from;
+        if (Mathf.Approximately(delta, 0f)) return "";
+
+        string label = LanguageManager.Instance != null ? LanguageManager.Instance.GetTranslation(key) : key;
+        return label + " " + (delta > 0 ? "+" : "") + delta.ToString("0.#") + "\n";
     }
 }

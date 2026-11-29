@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+	<translation key="damage" russian="урон" english="damage" />
+	<translation key="radius" russian="радиус" english="radius" />
+	<translation key="speed" russian="скорость" english="speed" />
+	<translation key="duration" russian="длительность" english="duration" />
+	<translation key="pierce" russian="пробитие" english="pierce" />
+	<translation key="shoots" russian="количество" english="shots" />
+	<translation key="power" russian="сила" english="power" />
+	<translation key="tickRate" russian="частота" english="tick rate" />
+	<translation key="castInterval" russian="перезарядка" english="cooldown" />
+</translations>
